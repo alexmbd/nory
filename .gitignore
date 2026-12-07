@@ -1,2 +1,5 @@
 .vscode/
 dist/
+
+external/mpv/lib/windows/*
+!external/mpv/lib/windows/libmpv-2.zip
